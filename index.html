@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div class="msg-container">
+        <button id="new-btn">New Game</button>
+        <p id="msg" class="hide"></p>
+      </div>
+
+      <div class="start-container">
+        <p>Enter first Player Name:</p>
+        <input
+          type="text"
+          id="player1-name"
+          placeholder="Enter Player 1 Name"
+        />
+
+        <p>Enter second Player Name:</p>
+        <input
+          type="text"
+          id="player2-name"
+          placeholder="Enter Player 2 Name"
+        />
+        <p>Who should start the game?</p>
+        <select id="starter-choice">
+          <option value="player1">Player 1</option>
+          <option value="player2">Player 2</option>
+        </select>
+      </div>
+      <div id="start">
+        <p>Choose your symbol to start:</p>
+        <button id="start-x">Start with X</button>
+        <button id="start-o">Start with O</button>
+      </div>
+
+      <div class="player-names" id="player-names" style="display: none">
+        <p id="display-player1"></p>
+        <p id="display-player2"></p>
+      </div>
+
+      <main>
+        <h1>Tic Tac Toe</h1>
+        <div class="container">
+          <div class="game">
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+          </div>
+        </div>
+     
+      </main>
+    </div>
+    <script src="App.js"></script>
+  </body>
+</html>
